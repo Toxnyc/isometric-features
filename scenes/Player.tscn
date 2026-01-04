@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dg38t2wtu3k1p"]
+
+[ext_resource type="Script" uid="uid://dk1ro0e0ta05y" path="res://scenes/eba.gd" id="1_v6fml"]
+[ext_resource type="Texture2D" uid="uid://c4l5v7e40u6k1" path="res://scenes/eba.png" id="2_3li8b"]
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_v6fml")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, -50)
+texture = ExtResource("2_3li8b")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(0, -17)
+polygon = PackedVector2Array(0, 0, 31, 16, 0, 39, -31, 16)
+
+[node name="Camera2D" type="Camera2D" parent="."]
